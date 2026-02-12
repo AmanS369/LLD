@@ -1,6 +1,6 @@
-package org.example.src.impl;
+package org.example.parkingLot.src.impl;
 
-import org.example.src.CostComputation;
+import org.example.parkingLot.src.CostComputation;
 
 public class BikeCostComputation implements CostComputation {
     @Override

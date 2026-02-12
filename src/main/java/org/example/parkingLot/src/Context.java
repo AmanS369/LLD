@@ -1,9 +1,9 @@
-package org.example.src;
+package org.example.parkingLot.src;
 
-import org.example.enumClass.VehicleEnum;
-import org.example.src.impl.BikeCostComputation;
-import org.example.src.impl.CarCostComputation;
-import org.example.src.impl.TruckCostComputation;
+import org.example.parkingLot.enumClass.VehicleEnum;
+import org.example.parkingLot.src.impl.BikeCostComputation;
+import org.example.parkingLot.src.impl.CarCostComputation;
+import org.example.parkingLot.src.impl.TruckCostComputation;
 
 import java.util.HashMap;
 import java.util.Map;

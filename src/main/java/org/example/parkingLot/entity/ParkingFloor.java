@@ -1,4 +1,4 @@
-package org.example.entity;
+package org.example.parkingLot.entity;
 
 import java.util.List;
 

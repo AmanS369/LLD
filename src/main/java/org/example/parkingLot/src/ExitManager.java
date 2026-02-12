@@ -1,8 +1,8 @@
-package org.example.src;
+package org.example.parkingLot.src;
 
-import org.example.entity.ParkingSpot;
-import org.example.entity.Ticket;
-import org.example.entity.Vehicle;
+import org.example.parkingLot.entity.ParkingSpot;
+import org.example.parkingLot.entity.Ticket;
+import org.example.parkingLot.entity.Vehicle;
 
 import java.time.LocalDateTime;
 

@@ -1,6 +1,6 @@
-package org.example.entity;
+package org.example.parkingLot.entity;
 
-import org.example.enumClass.VehicleEnum;
+import org.example.parkingLot.enumClass.VehicleEnum;
 
 public class Vehicle {
     Long vehicleNumber;

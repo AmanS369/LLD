@@ -1,6 +1,4 @@
-package org.example.entity;
-
-import org.example.enumClass.VehicleEnum;
+package org.example.parkingLot.entity;
 
 import java.time.LocalDateTime;
 import java.time.Duration;

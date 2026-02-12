@@ -1,4 +1,4 @@
-package org.example.enumClass;
+package org.example.parkingLot.enumClass;
 
 public enum VehicleEnum {
     BIKE("BIKE"),
